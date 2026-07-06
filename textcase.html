@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Text Case Converter - Tempatols</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🔤 Text Case Converter</h1>
+
+<p>Ubah huruf menjadi berbagai format.</p>
+
+</header>
+
+<div class="card">
+
+<textarea
+id="teks"
+rows="8"
+placeholder="Masukkan teks..."></textarea>
+
+<br><br>
+
+<button onclick="uppercase()">UPPERCASE</button>
+
+<button onclick="lowercase()">lowercase</button>
+
+<button onclick="titlecase()">Title Case</button>
+
+<button onclick="sentencecase()">Sentence Case</button>
+
+<br><br>
+
+<textarea
+id="hasil"
+rows="8"
+readonly></textarea>
+
+<br><br>
+
+<button onclick="copyHasil()">
+📋 Copy
+</button>
+
+<br><br>
+
+<a href="index.html">
+⬅ Kembali
+</a>
+
+</div>
+
+<script src="textcase.js"></script>
+
+</body>
+</html>

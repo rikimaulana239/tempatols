@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Password Generator - Tempatols</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🔐 Password Generator</h1>
+<p>Buat password yang kuat dan aman.</p>
+</header>
+
+<div class="card">
+
+<label>Panjang Password</label>
+
+<br><br>
+
+<input
+type="number"
+id="panjang"
+value="12"
+min="4"
+max="32">
+
+<br><br>
+
+<button onclick="generatePassword()">
+Generate Password
+</button>
+
+<br><br>
+
+<div id="hasil" class="hasil-password">
+Password akan muncul di sini.
+</div>
+
+<br>
+
+<button onclick="copyPassword()">
+📋 Copy Password
+</button>
+
+<br><br>
+
+<a href="index.html">
+⬅ Kembali
+</a>
+
+</div>
+
+<script src="generator.js"></script>
+
+</body>
+</html>

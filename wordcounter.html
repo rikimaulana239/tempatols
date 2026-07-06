@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Word Counter - Tempatols</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🚀 Tempatols</h1>
+<p>Semua Tools Online Gratis</p>
+</header>
+
+<div class="card">
+
+<textarea
+id="teks"
+rows="8"
+placeholder="Tulis atau tempel teks di sini..."
+oninput="hitungKata()">
+</textarea>
+
+<br><br>
+
+<button onclick="hitungKata()">Hitung</button>
+
+<div id="hasil" class="hasil-password">
+Masukkan teks di atas.
+</div>
+
+<br>
+
+<a href="index.html">← Kembali ke Beranda</a>
+
+</div>
+
+<script src="wordcounter.js"></script>
+
+</body>
+</html>

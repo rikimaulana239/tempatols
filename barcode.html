@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barcode Generator - Tempatols</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+</head>
+
+<body>
+
+<header>
+<h1>📦 Barcode Generator</h1>
+<p>Buat barcode dengan mudah.</p>
+</header>
+
+<div class="card">
+
+<input
+id="text"
+type="text"
+placeholder="Masukkan teks">
+
+<br><br>
+
+<button onclick="buatBarcode()">
+Generate Barcode
+</button>
+
+<br><br>
+<div id="hasil">
+    <svg id="barcode"></svg>
+</div>
+<br><br>
+
+<button onclick="downloadBarcode()">
+⬇ Download Barcode
+</button>
+</div>
+<script>
+function buatBarcode()
+{
+
+let text=document.getElementById("text").value;
+
+if(text=="")
+{
+alert("Masukkan teks!");
+return;
+}
+
+JsBarcode("#barcode", text,{
+format:"CODE128",
+width:2,
+height:100,
+displayValue:true
+});
+
+}
+function downloadBarcode() {
+    let svg = document.getElementById("barcode");
+    let data = new XMLSerializer().serializeToString(svg);
+    let canvas = document.createElement("canvas");
+    let ctx = canvas.getContext("2d");
+
+    let img = new Image();
+
+    img.onload = function () {
+        canvas.width = img.width;
+        canvas.height = img.height;
+        ctx.drawImage(img, 0, 0);
+
+        let a = document.createElement("a");
+        a.download = "barcode.png";
+        a.href = canvas.toDataURL("image/png");
+        a.click();
+    };
+
+    img.src = "data:image/svg+xml;base64," + btoa(data);
+}
+  
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currency Converter - Tempatols</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>💱 Currency Converter</h1>
+<p>Konversi mata uang sederhana.</p>
+</header>
+
+<div class="card">
+
+<input type="number" id="jumlah" placeholder="Masukkan jumlah">
+
+<br><br>
+
+<select id="from">
+<option value="IDR">🇮🇩 IDR</option>
+<option value="USD">🇺🇸 USD</option>
+<option value="EUR">🇪🇺 EUR</option>
+<option value="JPY">🇯🇵 JPY</option>
+</select>
+
+<br><br>
+
+<select id="to">
+<option value="USD">🇺🇸 USD</option>
+<option value="IDR">🇮🇩 IDR</option>
+<option value="EUR">🇪🇺 EUR</option>
+<option value="JPY">🇯🇵 JPY</option>
+</select>
+
+<br><br>
+
+<button onclick="convertCurrency()">
+Convert
+</button>
+
+<div id="hasil" class="hasil-password">
+Hasil akan muncul di sini.
+</div>
+
+<br>
+
+<a href="index.html">⬅ Kembali</a>
+
+</div>
+
+<script src="currency.js"></script>
+
+</body>
+</html>
